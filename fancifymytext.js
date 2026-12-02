@@ -16,5 +16,7 @@ function changeStyle() {
 
 function moo() {
     var text = document.getElementById("text");
-    text.value = text.value.toUpperCase();
+    var str = text.value.toUpperCase();
+    var parts = str.split(".");
+    text.value = parts.join("-Moo.");
 }
